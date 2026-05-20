@@ -5,11 +5,6 @@ declare(strict_types=1);
 namespace GeorgRinger\ErrorRedirects\EventListener;
 
 use TYPO3\CMS\Core\Attribute\AsEventListener;
-use TYPO3\CMS\Core\Configuration\Features;
-use TYPO3\CMS\Core\Database\Connection;
-use TYPO3\CMS\Core\Database\ConnectionPool;
-use TYPO3\CMS\Core\Utility\GeneralUtility;
-use TYPO3\CMS\Extbase\Utility\DebuggerUtility;
 use TYPO3\CMS\Redirects\Event\RedirectWasHitEvent;
 
 /**

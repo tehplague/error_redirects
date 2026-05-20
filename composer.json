@@ -19,7 +19,7 @@
 		"GPL-2.0-or-later"
 	],
 	"require": {
-		"typo3/cms-redirects": "^12 || ^13"
+		"typo3/cms-redirects": "^12 || ^13 || ^14"
 	},
 	"autoload": {
 		"psr-4": {
